@@ -1,0 +1,25 @@
+# Example config. The real one lives in Coolify, at /config/sites.yaml.
+# Redeploy the app after changing it.
+#
+# Settings: title, headline, message, signed, lang, theme (dark or light),
+# status (200, 410 = gone for good, 503 = back later), aliases (more domains).
+# Anything left out comes from "default". {domain} becomes the site's address.
+
+default:
+  title: "{domain}"
+  headline: This site is closed
+  message: "{domain} is no longer being maintained."
+
+old-project.example.com:
+  title: Old Project
+  headline: Sorry!
+  message: I can't put time into Old Project right now. If you'd like to see it back, let me know!
+  signed: Me
+  aliases:
+    - www.old-project.example.com
+
+shop.example.com:
+  headline: Închis temporar
+  message: Vă rugăm reveniți mai târziu.
+  lang: ro
+  status: 503
